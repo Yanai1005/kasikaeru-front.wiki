@@ -20,3 +20,9 @@
 PRする先は必ずreleaseブランチにすること
 
 ![image](https://github.com/user-attachments/assets/1e6f5615-49ab-46f2-8f28-f6b0e90aff31)
+
+### リモート先のブランチを取得
+```
+git fetch origin
+git checkout release
+```
