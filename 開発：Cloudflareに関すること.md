@@ -1,6 +1,5 @@
 ## ドキュメント
-
-- [[Remix Cloudflare 公式ドキュメント](https://remix.run/guides/vite#cloudflare)](https://remix.run/guides/vite#cloudflare)
+[Remix Cloudflare 公式ドキュメント](https://remix.run/guides/vite#cloudflare)
 
 ## 開発・デプロイメント
 ### ローカル開発（Wrangler起動）
