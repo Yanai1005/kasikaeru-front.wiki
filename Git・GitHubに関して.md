@@ -24,5 +24,5 @@ PRする先は必ずreleaseブランチにすること
 ### リモート先のブランチを取得
 ```
 git fetch origin
-git checkout release
+git checkout ブランチ名
 ```
